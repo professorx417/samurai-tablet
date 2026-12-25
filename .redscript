@@ -1,0 +1,4 @@
+source_roots = [
+  ".",
+  "C:/Program Files (x86)/Steam/steamapps/common/Cyberpunk 2077/r6/scripts/BrowserExtension",
+]

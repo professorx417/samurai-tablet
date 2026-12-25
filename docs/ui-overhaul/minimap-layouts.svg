@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1596 1060" width="1596" height="1060" shape-rendering="crispEdges">
+  <!-- SamuraiOS MAP screen layouts, drawn on the tablet's real 512 x 288 pixel grid
+       (1 unit here = 1 tablet pixel), shown 1.5x. Bar 32 px, app area 256 px. -->
+  <defs>
+    <style>
+      .t { font-family: Rajdhani, 'Arial Narrow', 'Segoe UI', sans-serif; }
+      .cap { font-family: 'Segoe UI', Arial, sans-serif; fill: #d8e6ea; }
+      .capb { font-family: 'Segoe UI', Arial, sans-serif; fill: #ffffff; font-weight: 600; }
+    </style>
+    <!-- The game's minimap square, in its own units (450 x 450). -->
+    <clipPath id="sq"><rect x="0" y="0" width="450" height="450"/></clipPath>
+    <symbol id="map" viewBox="0 0 450 450">
+      <g clip-path="url(#sq)">
+        <rect x="0" y="0" width="450" height="450" fill="#04161a"/>
+        <polygon points="-20,300 450,140 450,230 -20,390" fill="#1e6d6a"/>
+        <polygon points="250,-10 310,-10 210,190 150,190" fill="#1e6d6a"/>
+        <polygon points="150,190 210,190 230,330 170,330" fill="#1e6d6a" opacity="0.8"/>
+        <g fill="none" stroke="#5d7a80" stroke-width="6" opacity="0.7">
+          <rect x="40" y="60" width="40" height="22"/><rect x="330" y="40" width="30" height="40"/>
+          <rect x="60" y="210" width="60" height="18"/><rect x="300" y="300" width="70" height="30"/>
+          <line x1="370" y1="250" x2="370" y2="330"/><line x1="395" y1="250" x2="395" y2="330"/>
+          <line x1="100" y1="110" x2="100" y2="170"/>
+        </g>
+        <circle cx="200" cy="215" r="14" fill="none" stroke="#f5e533" stroke-width="5"/>
+        <rect x="197" y="203" width="6" height="14" fill="#f5e533"/><rect x="197" y="221" width="6" height="5" fill="#f5e533"/>
+        <polygon points="250,190 268,228 250,218 232,228" fill="#7dffb0"/>
+        <circle cx="150" cy="160" r="8" fill="none" stroke="#e8dcc0" stroke-width="4"/>
+        <circle cx="290" cy="240" r="8" fill="none" stroke="#e8dcc0" stroke-width="4"/>
+      </g>
+      <rect x="2" y="2" width="446" height="446" fill="none" stroke="#5ef5ff" stroke-width="4" opacity="0.8"/>
+    </symbol>
+    <!-- The bar, the same on every screen. -->
+    <symbol id="bar" viewBox="0 0 512 32">
+      <rect x="0" y="0" width="512" height="32" fill="#08191e"/>
+      <rect x="0" y="31" width="512" height="1" fill="#ff6154"/>
+      <polygon points="5,4 75,4 75,24 71,28 5,28" fill="#0f3339" stroke="#5ef5ff" stroke-width="1"/>
+      <text class="t" x="40" y="21" font-size="13" fill="#5ef5ff" text-anchor="middle">&lt; HOME</text>
+      <text class="t" x="256" y="21" font-size="14" fill="#ff6154" text-anchor="middle">SAMURAI-OS // MAP</text>
+      <text class="t" x="505" y="21" font-size="13" fill="#ff6154" text-anchor="end">01:28</text>
+    </symbol>
+  </defs>
+
+  <rect x="0" y="0" width="1596" height="1060" fill="#1a1d22"/>
+
+  <!-- ============ A ============ -->
+  <g transform="translate(20,20)">
+    <text class="capb" x="0" y="18" font-size="20">A. Map as it is now, game's clock and compass kept</text>
+    <text class="cap" x="0" y="40" font-size="15">Map square 202 px (0.45 tablet px per HUD unit). Objective panel 200 px wide, as tall as its text.</text>
+    <g transform="translate(0,52) scale(1.5)">
+      <rect x="0" y="0" width="512" height="288" fill="#05080d"/>
+      <use href="#bar" xlink:href="#bar" x="0" y="0" width="512" height="32"/>
+      <!-- game clock and compass, outside the square -->
+      <text class="t" x="12" y="56" font-size="11" fill="#5ef5ff">1:28 AM</text>
+      <circle cx="232" cy="66" r="9" fill="none" stroke="#ff6154" stroke-width="1" opacity="0.5"/>
+      <text class="t" x="232" y="69" font-size="7" fill="#ff6154" text-anchor="middle" opacity="0.6">N</text>
+      <text class="t" x="214" y="56" font-size="5" fill="#5ef5ff" text-anchor="end" opacity="0.4">CONNECTION DBS 0x1F</text>
+      <use href="#map" xlink:href="#map" x="12" y="60" width="202" height="202"/>
+      <!-- objective -->
+      <polygon points="302,60 494,60 502,68 502,138 498,142 302,142" fill="#08191e" stroke="#ff6154" stroke-width="1"/>
+      <text class="t" x="402" y="73" font-size="7" fill="#ff6154" text-anchor="middle">OBJECTIVE</text>
+      <text class="t" x="312" y="96" font-size="10" fill="#f5e533">BALLS TO THE WALL</text>
+      <rect x="316" y="104" width="7" height="8" fill="#f5e533"/>
+      <text class="t" x="327" y="112" font-size="10" fill="#f5e533">Talk to the strangers.</text>
+    </g>
+  </g>
+
+  <!-- ============ B ============ -->
+  <g transform="translate(818,20)">
+    <text class="capb" x="0" y="18" font-size="20">B. Bigger map: clock and compass hidden on the tablet</text>
+    <text class="cap" x="0" y="40" font-size="15">The bar already shows the time. Map square 225 px, exactly 2 HUD units per tablet px.</text>
+    <g transform="translate(0,52) scale(1.5)">
+      <rect x="0" y="0" width="512" height="288" fill="#05080d"/>
+      <use href="#bar" xlink:href="#bar" x="0" y="0" width="512" height="32"/>
+      <use href="#map" xlink:href="#map" x="16" y="48" width="225" height="225"/>
+      <polygon points="296,48 492,48 500,56 500,130 496,134 296,134" fill="#08191e" stroke="#ff6154" stroke-width="1"/>
+      <text class="t" x="398" y="61" font-size="7" fill="#ff6154" text-anchor="middle">OBJECTIVE</text>
+      <text class="t" x="306" y="85" font-size="10" fill="#f5e533">BALLS TO THE WALL</text>
+      <rect x="310" y="93" width="7" height="8" fill="#f5e533"/>
+      <text class="t" x="321" y="101" font-size="10" fill="#f5e533">Talk to the strangers.</text>
+    </g>
+  </g>
+
+  <!-- ============ C ============ -->
+  <g transform="translate(20,540)">
+    <text class="capb" x="0" y="18" font-size="20">C. B, with the panel filled: distance and area under the objective</text>
+    <text class="cap" x="0" y="40" font-size="15">Same map as B. Panel full height; distance from the journal, area from the game's map data.</text>
+    <g transform="translate(0,52) scale(1.5)">
+      <rect x="0" y="0" width="512" height="288" fill="#05080d"/>
+      <use href="#bar" xlink:href="#bar" x="0" y="0" width="512" height="32"/>
+      <use href="#map" xlink:href="#map" x="16" y="48" width="225" height="225"/>
+      <polygon points="296,48 492,48 500,56 500,269 496,273 296,273" fill="#08191e" stroke="#ff6154" stroke-width="1"/>
+      <text class="t" x="398" y="61" font-size="7" fill="#ff6154" text-anchor="middle">OBJECTIVE</text>
+      <text class="t" x="306" y="85" font-size="10" fill="#f5e533">BALLS TO THE WALL</text>
+      <rect x="310" y="93" width="7" height="8" fill="#f5e533"/>
+      <text class="t" x="321" y="101" font-size="10" fill="#f5e533">Talk to the strangers.</text>
+      <rect x="306" y="124" width="184" height="1" fill="#ff6154" opacity="0.6"/>
+      <text class="t" x="306" y="146" font-size="7" fill="#ff6154">DISTANCE</text>
+      <text class="t" x="306" y="162" font-size="12" fill="#5ef5ff" opacity="0.75">20 M</text>
+      <text class="t" x="306" y="186" font-size="7" fill="#ff6154">AREA</text>
+      <text class="t" x="306" y="202" font-size="12" fill="#5ef5ff" opacity="0.75">KABUKI, WATSON</text>
+    </g>
+  </g>
+
+  <!-- ============ D ============ -->
+  <g transform="translate(818,540)">
+    <text class="capb" x="0" y="18" font-size="20">D. Objective as a strip on top, map centred below</text>
+    <text class="cap" x="0" y="40" font-size="15">Objective in one line across the screen. Map square 210 px, empty sides.</text>
+    <g transform="translate(0,52) scale(1.5)">
+      <rect x="0" y="0" width="512" height="288" fill="#05080d"/>
+      <use href="#bar" xlink:href="#bar" x="0" y="0" width="512" height="32"/>
+      <polygon points="16,40 488,40 496,48 496,62 492,66 16,66" fill="#08191e" stroke="#ff6154" stroke-width="1"/>
+      <text class="t" x="26" y="57" font-size="10" fill="#f5e533">BALLS TO THE WALL</text>
+      <rect x="150" y="49" width="7" height="8" fill="#f5e533"/>
+      <text class="t" x="161" y="57" font-size="10" fill="#f5e533">Talk to the strangers.</text>
+      <use href="#map" xlink:href="#map" x="151" y="72" width="210" height="210"/>
+    </g>
+  </g>
+</svg>

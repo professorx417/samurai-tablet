@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.21)
+project(SamuraiTabletGps LANGUAGES C CXX)
+# SamuraiTabletGps.dll: the GPS line to a crime (Main.cpp).
+set(CMAKE_CXX_STANDARD 20)
+set(RED4EXT_HEADER_ONLY ON CACHE BOOL "" FORCE)
+set(RED4EXT_SDK_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../audio-plugin/third_party/RED4ext.SDK-2.51" CACHE PATH "RED4ext.SDK for game 2.51")
+add_subdirectory("${RED4EXT_SDK_DIR}" sdk)
+add_library(SamuraiTabletGps SHARED Main.cpp)
+target_link_libraries(SamuraiTabletGps PRIVATE RED4ext.SDK)
+target_compile_definitions(SamuraiTabletGps PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)

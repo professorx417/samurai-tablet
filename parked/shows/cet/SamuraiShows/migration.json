@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "addon": "SamuraiShows",
+  "target": "0.2.5.9",
+  "enabled": true,
+  "original": "CyberpunkVRPort_SamuraiShows",
+  "native_globals": []
+}

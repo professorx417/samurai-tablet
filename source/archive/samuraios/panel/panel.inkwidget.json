@@ -1,0 +1,338 @@
+{
+    "Header":  {
+                   "WolvenKitVersion":  "10.0.0-beta.1",
+                   "WKitJsonVersion":  "0.0.9",
+                   "GameVersion":  2500,
+                   "ExportedDateTime":  "2026-11-24T17:44:03.5496444Z",
+                   "DataType":  "CR2W",
+                   "ArchiveFileName":  "samuraios\\panel\\panel.inkwidget"
+               },
+    "Data":  {
+                 "Version":  195,
+                 "BuildVersion":  0,
+                 "RootChunk":  {
+                                   "$type":  "inkWidgetLibraryResource",
+                                   "animationLibraryResRef":  {
+                                                                  "DepotPath":  {
+                                                                                    "$type":  "ResourcePath",
+                                                                                    "$storage":  "uint64",
+                                                                                    "$value":  "0"
+                                                                                },
+                                                                  "Flags":  "Soft"
+                                                              },
+                                   "cookingPlatform":  "PLATFORM_PC",
+                                   "externalDependenciesForInternalItems":  [
+
+                                                                            ],
+                                   "externalLibraries":  [
+
+                                                         ],
+                                   "libraryItems":  [
+                                                        {
+                                                            "$type":  "inkWidgetLibraryItem",
+                                                            "name":  {
+                                                                         "$type":  "CName",
+                                                                         "$storage":  "string",
+                                                                         "$value":  "Root"
+                                                                     },
+                                                            "package":  {
+                                                                            "Flags":  0,
+                                                                            "Type":  "WolvenKit.RED4.Archive.Buffer.CR2WWrapper, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                                                            "Data":  {
+                                                                                         "File":  {
+                                                                                                      "Version":  195,
+                                                                                                      "BuildVersion":  0,
+                                                                                                      "RootChunk":  {
+                                                                                                                        "$type":  "inkWidgetLibraryItemInstance",
+                                                                                                                        "gameController":  null,
+                                                                                                                        "rootResolution":  "UltraHD_3840_2160",
+                                                                                                                        "rootWidget":  {
+                                                                                                                                           "HandleId":  "402",
+                                                                                                                                           "Data":  {
+                                                                                                                                                        "$type":  "inkCanvasWidget",
+                                                                                                                                                        "affectsLayoutWhenHidden":  0,
+                                                                                                                                                        "backendData":  null,
+                                                                                                                                                        "canSupportFocus":  0,
+                                                                                                                                                        "childMargin":  {
+                                                                                                                                                                            "$type":  "inkMargin",
+                                                                                                                                                                            "bottom":  0,
+                                                                                                                                                                            "left":  0,
+                                                                                                                                                                            "right":  0,
+                                                                                                                                                                            "top":  0
+                                                                                                                                                                        },
+                                                                                                                                                        "childOrder":  "Forward",
+                                                                                                                                                        "children":  {
+                                                                                                                                                                         "HandleId":  "403",
+                                                                                                                                                                         "Data":  {
+                                                                                                                                                                                      "$type":  "inkMultiChildren",
+                                                                                                                                                                                      "children":  [
+
+                                                                                                                                                                                                   ]
+                                                                                                                                                                                  }
+                                                                                                                                                                     },
+                                                                                                                                                        "effects":  [
+
+                                                                                                                                                                    ],
+                                                                                                                                                        "fitToContent":  0,
+                                                                                                                                                        "isInteractive":  0,
+                                                                                                                                                        "layout":  {
+                                                                                                                                                                       "$type":  "inkWidgetLayout",
+                                                                                                                                                                       "anchor":  "Fill",
+                                                                                                                                                                       "anchorPoint":  {
+                                                                                                                                                                                           "$type":  "Vector2",
+                                                                                                                                                                                           "X":  0.5,
+                                                                                                                                                                                           "Y":  0.5
+                                                                                                                                                                                       },
+                                                                                                                                                                       "HAlign":  "Fill",
+                                                                                                                                                                       "margin":  {
+                                                                                                                                                                                      "$type":  "inkMargin",
+                                                                                                                                                                                      "bottom":  0,
+                                                                                                                                                                                      "left":  0,
+                                                                                                                                                                                      "right":  0,
+                                                                                                                                                                                      "top":  0
+                                                                                                                                                                                  },
+                                                                                                                                                                       "padding":  {
+                                                                                                                                                                                       "$type":  "inkMargin",
+                                                                                                                                                                                       "bottom":  0,
+                                                                                                                                                                                       "left":  0,
+                                                                                                                                                                                       "right":  0,
+                                                                                                                                                                                       "top":  0
+                                                                                                                                                                                   },
+                                                                                                                                                                       "sizeCoefficient":  1,
+                                                                                                                                                                       "sizeRule":  "Fixed",
+                                                                                                                                                                       "VAlign":  "Fill"
+                                                                                                                                                                   },
+                                                                                                                                                        "logicController":  null,
+                                                                                                                                                        "name":  {
+                                                                                                                                                                     "$type":  "CName",
+                                                                                                                                                                     "$storage":  "string",
+                                                                                                                                                                     "$value":  "Root"
+                                                                                                                                                                 },
+                                                                                                                                                        "opacity":  1,
+                                                                                                                                                        "parentWidget":  null,
+                                                                                                                                                        "propertyManager":  null,
+                                                                                                                                                        "proxyWidget":  null,
+                                                                                                                                                        "renderTransform":  {
+                                                                                                                                                                                "$type":  "inkUITransform",
+                                                                                                                                                                                "rotation":  0,
+                                                                                                                                                                                "scale":  {
+                                                                                                                                                                                              "$type":  "Vector2",
+                                                                                                                                                                                              "X":  1,
+                                                                                                                                                                                              "Y":  1
+                                                                                                                                                                                          },
+                                                                                                                                                                                "shear":  {
+                                                                                                                                                                                              "$type":  "Vector2",
+                                                                                                                                                                                              "X":  0,
+                                                                                                                                                                                              "Y":  0
+                                                                                                                                                                                          },
+                                                                                                                                                                                "translation":  {
+                                                                                                                                                                                                    "$type":  "Vector2",
+                                                                                                                                                                                                    "X":  0,
+                                                                                                                                                                                                    "Y":  0
+                                                                                                                                                                                                }
+                                                                                                                                                                            },
+                                                                                                                                                        "renderTransformPivot":  {
+                                                                                                                                                                                     "$type":  "Vector2",
+                                                                                                                                                                                     "X":  0.5,
+                                                                                                                                                                                     "Y":  0.5
+                                                                                                                                                                                 },
+                                                                                                                                                        "secondaryControllers":  [
+
+                                                                                                                                                                                 ],
+                                                                                                                                                        "size":  {
+                                                                                                                                                                     "$type":  "Vector2",
+                                                                                                                                                                     "X":  2000,
+                                                                                                                                                                     "Y":  1200
+                                                                                                                                                                 },
+                                                                                                                                                        "state":  {
+                                                                                                                                                                      "$type":  "CName",
+                                                                                                                                                                      "$storage":  "string",
+                                                                                                                                                                      "$value":  "Default"
+                                                                                                                                                                  },
+                                                                                                                                                        "style":  null,
+                                                                                                                                                        "tintColor":  {
+                                                                                                                                                                          "$type":  "HDRColor",
+                                                                                                                                                                          "Alpha":  1,
+                                                                                                                                                                          "Blue":  1,
+                                                                                                                                                                          "Green":  1,
+                                                                                                                                                                          "Red":  1
+                                                                                                                                                                      },
+                                                                                                                                                        "userData":  [
+
+                                                                                                                                                                     ],
+                                                                                                                                                        "visible":  1
+                                                                                                                                                    }
+                                                                                                                                       }
+                                                                                                                    },
+                                                                                                      "EmbeddedFiles":  [
+
+                                                                                                                        ]
+                                                                                                  }
+                                                                                     }
+                                                                        },
+                                                            "packageData":  {
+                                                                                "BufferId":  "5",
+                                                                                "Flags":  7471104,
+                                                                                "Type":  "WolvenKit.RED4.Archive.Buffer.RedPackage, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                                                                "Data":  {
+                                                                                             "Version":  4,
+                                                                                             "Sections":  7,
+                                                                                             "CruidIndex":  0,
+                                                                                             "CruidDict":  {
+
+                                                                                                           },
+                                                                                             "Chunks":  [
+                                                                                                            {
+                                                                                                                "$type":  "inkWidgetLibraryItemInstance",
+                                                                                                                "gameController":  null,
+                                                                                                                "rootResolution":  "UltraHD_3840_2160",
+                                                                                                                "rootWidget":  {
+                                                                                                                                   "HandleId":  "460",
+                                                                                                                                   "Data":  {
+                                                                                                                                                "$type":  "inkCanvasWidget",
+                                                                                                                                                "affectsLayoutWhenHidden":  0,
+                                                                                                                                                "backendData":  {
+                                                                                                                                                                    "HandleId":  "461",
+                                                                                                                                                                    "Data":  {
+                                                                                                                                                                                 "$type":  "inkWidgetBackendData",
+                                                                                                                                                                                 "boundLibraryItemName":  {
+                                                                                                                                                                                                              "$type":  "CName",
+                                                                                                                                                                                                              "$storage":  "string",
+                                                                                                                                                                                                              "$value":  "None"
+                                                                                                                                                                                                          },
+                                                                                                                                                                                 "isHiddenInEditor":  0,
+                                                                                                                                                                                 "isLocked":  0,
+                                                                                                                                                                                 "owner":  {
+                                                                                                                                                                                               "HandleRefId":  "460"
+                                                                                                                                                                                           }
+                                                                                                                                                                             }
+                                                                                                                                                                },
+                                                                                                                                                "canSupportFocus":  0,
+                                                                                                                                                "childMargin":  {
+                                                                                                                                                                    "$type":  "inkMargin",
+                                                                                                                                                                    "bottom":  0,
+                                                                                                                                                                    "left":  0,
+                                                                                                                                                                    "right":  0,
+                                                                                                                                                                    "top":  0
+                                                                                                                                                                },
+                                                                                                                                                "childOrder":  "Forward",
+                                                                                                                                                "children":  {
+                                                                                                                                                                 "HandleId":  "462",
+                                                                                                                                                                 "Data":  {
+                                                                                                                                                                              "$type":  "inkMultiChildren",
+                                                                                                                                                                              "children":  [
+
+                                                                                                                                                                                           ]
+                                                                                                                                                                          }
+                                                                                                                                                             },
+                                                                                                                                                "effects":  [
+
+                                                                                                                                                            ],
+                                                                                                                                                "fitToContent":  0,
+                                                                                                                                                "isInteractive":  0,
+                                                                                                                                                "layout":  {
+                                                                                                                                                               "$type":  "inkWidgetLayout",
+                                                                                                                                                               "anchor":  "Fill",
+                                                                                                                                                               "anchorPoint":  {
+                                                                                                                                                                                   "$type":  "Vector2",
+                                                                                                                                                                                   "X":  0.5,
+                                                                                                                                                                                   "Y":  0.5
+                                                                                                                                                                               },
+                                                                                                                                                               "HAlign":  "Fill",
+                                                                                                                                                               "margin":  {
+                                                                                                                                                                              "$type":  "inkMargin",
+                                                                                                                                                                              "bottom":  0,
+                                                                                                                                                                              "left":  0,
+                                                                                                                                                                              "right":  0,
+                                                                                                                                                                              "top":  0
+                                                                                                                                                                          },
+                                                                                                                                                               "padding":  {
+                                                                                                                                                                               "$type":  "inkMargin",
+                                                                                                                                                                               "bottom":  0,
+                                                                                                                                                                               "left":  0,
+                                                                                                                                                                               "right":  0,
+                                                                                                                                                                               "top":  0
+                                                                                                                                                                           },
+                                                                                                                                                               "sizeCoefficient":  1,
+                                                                                                                                                               "sizeRule":  "Fixed",
+                                                                                                                                                               "VAlign":  "Fill"
+                                                                                                                                                           },
+                                                                                                                                                "logicController":  null,
+                                                                                                                                                "name":  {
+                                                                                                                                                             "$type":  "CName",
+                                                                                                                                                             "$storage":  "string",
+                                                                                                                                                             "$value":  "Root"
+                                                                                                                                                         },
+                                                                                                                                                "opacity":  1,
+                                                                                                                                                "parentWidget":  null,
+                                                                                                                                                "propertyManager":  null,
+                                                                                                                                                "proxyWidget":  null,
+                                                                                                                                                "renderTransform":  {
+                                                                                                                                                                        "$type":  "inkUITransform",
+                                                                                                                                                                        "rotation":  0,
+                                                                                                                                                                        "scale":  {
+                                                                                                                                                                                      "$type":  "Vector2",
+                                                                                                                                                                                      "X":  1,
+                                                                                                                                                                                      "Y":  1
+                                                                                                                                                                                  },
+                                                                                                                                                                        "shear":  {
+                                                                                                                                                                                      "$type":  "Vector2",
+                                                                                                                                                                                      "X":  0,
+                                                                                                                                                                                      "Y":  0
+                                                                                                                                                                                  },
+                                                                                                                                                                        "translation":  {
+                                                                                                                                                                                            "$type":  "Vector2",
+                                                                                                                                                                                            "X":  0,
+                                                                                                                                                                                            "Y":  0
+                                                                                                                                                                                        }
+                                                                                                                                                                    },
+                                                                                                                                                "renderTransformPivot":  {
+                                                                                                                                                                             "$type":  "Vector2",
+                                                                                                                                                                             "X":  0.5,
+                                                                                                                                                                             "Y":  0.5
+                                                                                                                                                                         },
+                                                                                                                                                "secondaryControllers":  [
+
+                                                                                                                                                                         ],
+                                                                                                                                                "size":  {
+                                                                                                                                                             "$type":  "Vector2",
+                                                                                                                                                             "X":  2000,
+                                                                                                                                                             "Y":  1200
+                                                                                                                                                         },
+                                                                                                                                                "state":  {
+                                                                                                                                                              "$type":  "CName",
+                                                                                                                                                              "$storage":  "string",
+                                                                                                                                                              "$value":  "Default"
+                                                                                                                                                          },
+                                                                                                                                                "style":  null,
+                                                                                                                                                "tintColor":  {
+                                                                                                                                                                  "$type":  "HDRColor",
+                                                                                                                                                                  "Alpha":  1,
+                                                                                                                                                                  "Blue":  1,
+                                                                                                                                                                  "Green":  1,
+                                                                                                                                                                  "Red":  1
+                                                                                                                                                              },
+                                                                                                                                                "userData":  [
+
+                                                                                                                                                             ],
+                                                                                                                                                "visible":  1
+                                                                                                                                            }
+                                                                                                                               }
+                                                                                                            }
+                                                                                                        ]
+                                                                                         }
+                                                                            }
+                                                        }
+                                                    ],
+                                   "rootDefinitionIndex":  0,
+                                   "rootResolution":  "UltraHD_3840_2160",
+                                   "sequences":  [
+
+                                                 ],
+                                   "version":  "Default"
+                               },
+                 "EmbeddedFiles":  [
+
+                                   ]
+             }
+}

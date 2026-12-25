@@ -1,0 +1,1126 @@
+{
+    "Header":  {
+                   "WolvenKitVersion":  "10.0.0-beta.1",
+                   "WKitJsonVersion":  "0.0.9",
+                   "GameVersion":  2500,
+                   "ExportedDateTime":  "2026-11-24T17:42:03.0486010Z",
+                   "DataType":  "CR2W",
+                   "ArchiveFileName":  "samuraios\\panel\\panel.ent"
+               },
+    "Data":  {
+                 "Version":  195,
+                 "BuildVersion":  0,
+                 "RootChunk":  {
+                                   "$type":  "entEntityTemplate",
+                                   "appearances":  [
+
+                                                   ],
+                                   "backendDataOverrides":  [
+
+                                                            ],
+                                   "bindingOverrides":  [
+
+                                                        ],
+                                   "compiledData":  {
+                                                        "BufferId":  "0",
+                                                        "Flags":  7471104,
+                                                        "Type":  "WolvenKit.RED4.Archive.Buffer.RedPackage, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                                        "Data":  {
+                                                                     "Version":  4,
+                                                                     "Sections":  7,
+                                                                     "CruidIndex":  0,
+                                                                     "CruidDict":  {
+                                                                                       "0":  "0",
+                                                                                       "1":  "2004048874099503104",
+                                                                                       "2":  "2282420182661963776"
+                                                                                   },
+                                                                     "Chunks":  [
+                                                                                    {
+                                                                                        "$type":  "entEntity",
+                                                                                        "customCameraTarget":  "ECCTV_All",
+                                                                                        "renderSceneLayerMask":  "Default"
+                                                                                    },
+                                                                                    {
+                                                                                        "$type":  "entMeshComponent",
+                                                                                        "autoHideDistance":  0,
+                                                                                        "castLocalShadows":  "Never",
+                                                                                        "castRayTracedGlobalShadows":  "Never",
+                                                                                        "castRayTracedLocalShadows":  "Never",
+                                                                                        "castShadows":  "Never",
+                                                                                        "chunkMask":  "18446744073709551615",
+                                                                                        "forcedLodDistance":  "Default",
+                                                                                        "forceLODLevel":  -1,
+                                                                                        "id":  "2004048874099503104",
+                                                                                        "isEnabled":  1,
+                                                                                        "isReplicable":  0,
+                                                                                        "localTransform":  {
+                                                                                                               "$type":  "WorldTransform",
+                                                                                                               "Orientation":  {
+                                                                                                                                   "$type":  "Quaternion",
+                                                                                                                                   "i":  0,
+                                                                                                                                   "j":  0,
+                                                                                                                                   "k":  0,
+                                                                                                                                   "r":  1
+                                                                                                                               },
+                                                                                                               "Position":  {
+                                                                                                                                "$type":  "WorldPosition",
+                                                                                                                                "x":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      },
+                                                                                                                                "y":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      },
+                                                                                                                                "z":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      }
+                                                                                                                            }
+                                                                                                           },
+                                                                                        "LODMode":  "AlwaysVisible",
+                                                                                        "mesh":  {
+                                                                                                     "DepotPath":  {
+                                                                                                                       "$type":  "ResourcePath",
+                                                                                                                       "$storage":  "string",
+                                                                                                                       "$value":  "samuraios\\panel\\panel_screen.mesh"
+                                                                                                                   },
+                                                                                                     "Flags":  "Default"
+                                                                                                 },
+                                                                                        "meshAppearance":  {
+                                                                                                               "$type":  "CName",
+                                                                                                               "$storage":  "string",
+                                                                                                               "$value":  "ue_metro_window_screen"
+                                                                                                           },
+                                                                                        "motionBlurScale":  1,
+                                                                                        "name":  {
+                                                                                                     "$type":  "CName",
+                                                                                                     "$storage":  "string",
+                                                                                                     "$value":  "screen"
+                                                                                                 },
+                                                                                        "navigationImpact":  {
+                                                                                                                 "$type":  "NavGenNavigationSetting",
+                                                                                                                 "navmeshImpact":  "Ignored"
+                                                                                                             },
+                                                                                        "numInstances":  0,
+                                                                                        "objectTypeID":  "ROT_Static",
+                                                                                        "order":  0,
+                                                                                        "overrideMeshNavigationImpact":  1,
+                                                                                        "parentTransform":  null,
+                                                                                        "renderingPlane":  "RPl_Scene",
+                                                                                        "renderSceneLayerMask":  "Default",
+                                                                                        "version":  0,
+                                                                                        "visualScale":  {
+                                                                                                            "$type":  "Vector3",
+                                                                                                            "X":  0.06,
+                                                                                                            "Y":  0.06,
+                                                                                                            "Z":  0.12
+                                                                                                        }
+                                                                                    },
+                                                                                    {
+                                                                                        "$type":  "WorldWidgetComponent",
+                                                                                        "cursorResource":  {
+                                                                                                               "DepotPath":  {
+                                                                                                                                 "$type":  "ResourcePath",
+                                                                                                                                 "$storage":  "string",
+                                                                                                                                 "$value":  "base\\gameplay\\gui\\widgets\\cursors\\default_cursor.inkwidget"
+                                                                                                                             },
+                                                                                                               "Flags":  "Obligatory"
+                                                                                                           },
+                                                                                        "glitchValue":  0,
+                                                                                        "id":  "2282420182661963776",
+                                                                                        "isEnabled":  1,
+                                                                                        "isReplicable":  0,
+                                                                                        "itemNameToSpawn":  {
+                                                                                                                "$type":  "CName",
+                                                                                                                "$storage":  "string",
+                                                                                                                "$value":  "None"
+                                                                                                            },
+                                                                                        "limitedSpawnDistanceFromVehicle":  1,
+                                                                                        "localTransform":  {
+                                                                                                               "$type":  "WorldTransform",
+                                                                                                               "Orientation":  {
+                                                                                                                                   "$type":  "Quaternion",
+                                                                                                                                   "i":  0,
+                                                                                                                                   "j":  0,
+                                                                                                                                   "k":  0,
+                                                                                                                                   "r":  1
+                                                                                                                               },
+                                                                                                               "Position":  {
+                                                                                                                                "$type":  "WorldPosition",
+                                                                                                                                "x":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      },
+                                                                                                                                "y":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      },
+                                                                                                                                "z":  {
+                                                                                                                                          "$type":  "FixedPoint",
+                                                                                                                                          "Bits":  0
+                                                                                                                                      }
+                                                                                                                            }
+                                                                                                           },
+                                                                                        "meshTargetBinding":  {
+                                                                                                                  "HandleId":  "0",
+                                                                                                                  "Data":  {
+                                                                                                                               "$type":  "worlduiMeshTargetBinding",
+                                                                                                                               "bindName":  {
+                                                                                                                                                "$type":  "CName",
+                                                                                                                                                "$storage":  "string",
+                                                                                                                                                "$value":  "screen"
+                                                                                                                                            },
+                                                                                                                               "enabled":  1,
+                                                                                                                               "enableMask":  {
+                                                                                                                                                  "$type":  "entTagMask",
+                                                                                                                                                  "excludedTags":  {
+                                                                                                                                                                       "$type":  "redTagList",
+                                                                                                                                                                       "tags":  [
+                                                                                                                                                                                    {
+                                                                                                                                                                                        "$type":  "CName",
+                                                                                                                                                                                        "$storage":  "string",
+                                                                                                                                                                                        "$value":  "NoBinding"
+                                                                                                                                                                                    }
+                                                                                                                                                                                ]
+                                                                                                                                                                   },
+                                                                                                                                                  "hardTags":  {
+                                                                                                                                                                   "$type":  "redTagList",
+                                                                                                                                                                   "tags":  [
+
+                                                                                                                                                                            ]
+                                                                                                                                                               },
+                                                                                                                                                  "softTags":  {
+                                                                                                                                                                   "$type":  "redTagList",
+                                                                                                                                                                   "tags":  [
+
+                                                                                                                                                                            ]
+                                                                                                                                                               }
+                                                                                                                                              }
+                                                                                                                           }
+                                                                                                              },
+                                                                                        "name":  {
+                                                                                                     "$type":  "CName",
+                                                                                                     "$storage":  "string",
+                                                                                                     "$value":  "ui"
+                                                                                                 },
+                                                                                        "parentTransform":  null,
+                                                                                        "sceneWidgetProperties":  {
+                                                                                                                      "$type":  "worlduiSceneWidgetProperties",
+                                                                                                                      "faceVector":  {
+                                                                                                                                         "$type":  "Vector3",
+                                                                                                                                         "X":  0,
+                                                                                                                                         "Y":  0,
+                                                                                                                                         "Z":  1
+                                                                                                                                     },
+                                                                                                                      "isAlwaysVisible":  0,
+                                                                                                                      "isInteractable":  0,
+                                                                                                                      "isInteractableFromBehind":  0,
+                                                                                                                      "maxInteractionDistance":  1,
+                                                                                                                      "overrideMaxInteractionDistance":  0,
+                                                                                                                      "projectionPlaneSize":  {
+                                                                                                                                                  "$type":  "Vector2",
+                                                                                                                                                  "X":  0.233845845,
+                                                                                                                                                  "Y":  0.131539702
+                                                                                                                                              },
+                                                                                                                      "renderingPlane":  "RPl_Scene",
+                                                                                                                      "useCustomFaceVector":  1
+                                                                                                                  },
+                                                                                        "screenAreaMultiplier":  1,
+                                                                                        "screenDefinition":  {
+                                                                                                                 "$type":  "SUIScreenDefinition",
+                                                                                                                 "screenDefinition":  {
+                                                                                                                                          "$type":  "TweakDBID",
+                                                                                                                                          "$storage":  "uint64",
+                                                                                                                                          "$value":  "0"
+                                                                                                                                      },
+                                                                                                                 "style":  {
+                                                                                                                               "$type":  "TweakDBID",
+                                                                                                                               "$storage":  "uint64",
+                                                                                                                               "$value":  "0"
+                                                                                                                           }
+                                                                                                             },
+                                                                                        "spawnDistanceOverride":  -1,
+                                                                                        "staticTextureResource":  {
+                                                                                                                      "DepotPath":  {
+                                                                                                                                        "$type":  "ResourcePath",
+                                                                                                                                        "$storage":  "string",
+                                                                                                                                        "$value":  "engine\\textures\\editor\\black.xbm"
+                                                                                                                                    },
+                                                                                                                      "Flags":  "Default"
+                                                                                                                  },
+                                                                                        "textureMaxMipBias":  0,
+                                                                                        "textureMinMipBias":  0,
+                                                                                        "tintColor":  {
+                                                                                                          "$type":  "Color",
+                                                                                                          "Alpha":  255,
+                                                                                                          "Blue":  255,
+                                                                                                          "Green":  255,
+                                                                                                          "Red":  255
+                                                                                                      },
+                                                                                        "widgetResource":  {
+                                                                                                               "DepotPath":  {
+                                                                                                                                 "$type":  "ResourcePath",
+                                                                                                                                 "$storage":  "string",
+                                                                                                                                 "$value":  "samuraios\\panel\\panel.inkwidget"
+                                                                                                                             },
+                                                                                                               "Flags":  "Default"
+                                                                                                           }
+                                                                                    }
+                                                                                ]
+                                                                 }
+                                                    },
+                                   "compiledEntityLODFlags":  0,
+                                   "componentResolveSettings":  [
+
+                                                                ],
+                                   "components":  [
+                                                      {
+                                                          "$type":  "entMeshComponent",
+                                                          "autoHideDistance":  0,
+                                                          "castLocalShadows":  "Never",
+                                                          "castRayTracedGlobalShadows":  "Never",
+                                                          "castRayTracedLocalShadows":  "Never",
+                                                          "castShadows":  "Never",
+                                                          "chunkMask":  "18446744073709551615",
+                                                          "forcedLodDistance":  "Default",
+                                                          "forceLODLevel":  -1,
+                                                          "id":  "2004048874099503104",
+                                                          "isEnabled":  1,
+                                                          "isReplicable":  0,
+                                                          "localTransform":  {
+                                                                                 "$type":  "WorldTransform",
+                                                                                 "Orientation":  {
+                                                                                                     "$type":  "Quaternion",
+                                                                                                     "i":  0,
+                                                                                                     "j":  0,
+                                                                                                     "k":  0,
+                                                                                                     "r":  1
+                                                                                                 },
+                                                                                 "Position":  {
+                                                                                                  "$type":  "WorldPosition",
+                                                                                                  "x":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        },
+                                                                                                  "y":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        },
+                                                                                                  "z":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        }
+                                                                                              }
+                                                                             },
+                                                          "LODMode":  "AlwaysVisible",
+                                                          "mesh":  {
+                                                                       "DepotPath":  {
+                                                                                         "$type":  "ResourcePath",
+                                                                                         "$storage":  "string",
+                                                                                         "$value":  "samuraios\\panel\\panel_screen.mesh"
+                                                                                     },
+                                                                       "Flags":  "Default"
+                                                                   },
+                                                          "meshAppearance":  {
+                                                                                 "$type":  "CName",
+                                                                                 "$storage":  "string",
+                                                                                 "$value":  "ue_metro_window_screen"
+                                                                             },
+                                                          "motionBlurScale":  1,
+                                                          "name":  {
+                                                                       "$type":  "CName",
+                                                                       "$storage":  "string",
+                                                                       "$value":  "screen"
+                                                                   },
+                                                          "navigationImpact":  {
+                                                                                   "$type":  "NavGenNavigationSetting",
+                                                                                   "navmeshImpact":  "Ignored"
+                                                                               },
+                                                          "numInstances":  0,
+                                                          "objectTypeID":  "ROT_Static",
+                                                          "order":  0,
+                                                          "overrideMeshNavigationImpact":  1,
+                                                          "parentTransform":  null,
+                                                          "renderingPlane":  "RPl_Scene",
+                                                          "renderSceneLayerMask":  "Default",
+                                                          "version":  0,
+                                                          "visualScale":  {
+                                                                              "$type":  "Vector3",
+                                                                              "X":  0.06,
+                                                                              "Y":  0.06,
+                                                                              "Z":  0.12
+                                                                          }
+                                                      },
+                                                      {
+                                                          "$type":  "WorldWidgetComponent",
+                                                          "cursorResource":  {
+                                                                                 "DepotPath":  {
+                                                                                                   "$type":  "ResourcePath",
+                                                                                                   "$storage":  "string",
+                                                                                                   "$value":  "base\\gameplay\\gui\\widgets\\cursors\\default_cursor.inkwidget"
+                                                                                               },
+                                                                                 "Flags":  "Obligatory"
+                                                                             },
+                                                          "glitchValue":  0,
+                                                          "id":  "2282420182661963776",
+                                                          "isEnabled":  1,
+                                                          "isReplicable":  0,
+                                                          "itemNameToSpawn":  {
+                                                                                  "$type":  "CName",
+                                                                                  "$storage":  "string",
+                                                                                  "$value":  "None"
+                                                                              },
+                                                          "limitedSpawnDistanceFromVehicle":  1,
+                                                          "localTransform":  {
+                                                                                 "$type":  "WorldTransform",
+                                                                                 "Orientation":  {
+                                                                                                     "$type":  "Quaternion",
+                                                                                                     "i":  0,
+                                                                                                     "j":  0,
+                                                                                                     "k":  0,
+                                                                                                     "r":  1
+                                                                                                 },
+                                                                                 "Position":  {
+                                                                                                  "$type":  "WorldPosition",
+                                                                                                  "x":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        },
+                                                                                                  "y":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        },
+                                                                                                  "z":  {
+                                                                                                            "$type":  "FixedPoint",
+                                                                                                            "Bits":  0
+                                                                                                        }
+                                                                                              }
+                                                                             },
+                                                          "meshTargetBinding":  {
+                                                                                    "HandleRefId":  "0"
+                                                                                },
+                                                          "name":  {
+                                                                       "$type":  "CName",
+                                                                       "$storage":  "string",
+                                                                       "$value":  "ui"
+                                                                   },
+                                                          "parentTransform":  null,
+                                                          "sceneWidgetProperties":  {
+                                                                                        "$type":  "worlduiSceneWidgetProperties",
+                                                                                        "faceVector":  {
+                                                                                                           "$type":  "Vector3",
+                                                                                                           "X":  0,
+                                                                                                           "Y":  0,
+                                                                                                           "Z":  1
+                                                                                                       },
+                                                                                        "isAlwaysVisible":  0,
+                                                                                        "isInteractable":  0,
+                                                                                        "isInteractableFromBehind":  0,
+                                                                                        "maxInteractionDistance":  1,
+                                                                                        "overrideMaxInteractionDistance":  0,
+                                                                                        "projectionPlaneSize":  {
+                                                                                                                    "$type":  "Vector2",
+                                                                                                                    "X":  0.233845845,
+                                                                                                                    "Y":  0.131539702
+                                                                                                                },
+                                                                                        "renderingPlane":  "RPl_Scene",
+                                                                                        "useCustomFaceVector":  1
+                                                                                    },
+                                                          "screenAreaMultiplier":  1,
+                                                          "screenDefinition":  {
+                                                                                   "$type":  "SUIScreenDefinition",
+                                                                                   "screenDefinition":  {
+                                                                                                            "$type":  "TweakDBID",
+                                                                                                            "$storage":  "uint64",
+                                                                                                            "$value":  "0"
+                                                                                                        },
+                                                                                   "style":  {
+                                                                                                 "$type":  "TweakDBID",
+                                                                                                 "$storage":  "uint64",
+                                                                                                 "$value":  "0"
+                                                                                             }
+                                                                               },
+                                                          "spawnDistanceOverride":  -1,
+                                                          "staticTextureResource":  {
+                                                                                        "DepotPath":  {
+                                                                                                          "$type":  "ResourcePath",
+                                                                                                          "$storage":  "string",
+                                                                                                          "$value":  "engine\\textures\\editor\\black.xbm"
+                                                                                                      },
+                                                                                        "Flags":  "Default"
+                                                                                    },
+                                                          "textureMaxMipBias":  0,
+                                                          "textureMinMipBias":  0,
+                                                          "tintColor":  {
+                                                                            "$type":  "Color",
+                                                                            "Alpha":  255,
+                                                                            "Blue":  255,
+                                                                            "Green":  255,
+                                                                            "Red":  255
+                                                                        },
+                                                          "widgetResource":  {
+                                                                                 "DepotPath":  {
+                                                                                                   "$type":  "ResourcePath",
+                                                                                                   "$storage":  "string",
+                                                                                                   "$value":  "samuraios\\panel\\panel.inkwidget"
+                                                                                               },
+                                                                                 "Flags":  "Default"
+                                                                             }
+                                                      }
+                                                  ],
+                                   "cookingPlatform":  "PLATFORM_PC",
+                                   "defaultAppearance":  {
+                                                             "$type":  "CName",
+                                                             "$storage":  "string",
+                                                             "$value":  "default"
+                                                         },
+                                   "entity":  {
+                                                  "HandleId":  "1",
+                                                  "Data":  {
+                                                               "$type":  "entEntity",
+                                                               "customCameraTarget":  "ECCTV_All",
+                                                               "renderSceneLayerMask":  "Default"
+                                                           }
+                                              },
+                                   "includeInstanceBuffer":  null,
+                                   "includes":  [
+
+                                                ],
+                                   "inplaceResources":  [
+                                                            {
+                                                                "DepotPath":  {
+                                                                                  "$type":  "ResourcePath",
+                                                                                  "$storage":  "string",
+                                                                                  "$value":  "samuraios\\panel\\panel_screen.mesh"
+                                                                              },
+                                                                "Flags":  "Embedded"
+                                                            }
+                                                        ],
+                                   "localData":  null,
+                                   "resolvedDependencies":  [
+                                                                {
+                                                                    "DepotPath":  {
+                                                                                      "$type":  "ResourcePath",
+                                                                                      "$storage":  "string",
+                                                                                      "$value":  "samuraios\\panel\\panel_screen.mesh"
+                                                                                  },
+                                                                    "Flags":  "Embedded"
+                                                                }
+                                                            ],
+                                   "visualTagsSchema":  null
+                               },
+                 "EmbeddedFiles":  [
+                                       {
+                                           "FileName":  {
+                                                            "$type":  "ResourcePath",
+                                                            "$storage":  "string",
+                                                            "$value":  "samuraios\\panel\\panel_screen.mesh"
+                                                        },
+                                           "Content":  {
+                                                           "$type":  "CMesh",
+                                                           "appearances":  [
+                                                                               {
+                                                                                   "HandleId":  "2",
+                                                                                   "Data":  {
+                                                                                                "$type":  "meshMeshAppearance",
+                                                                                                "chunkMaterials":  [
+                                                                                                                       {
+                                                                                                                           "$type":  "CName",
+                                                                                                                           "$storage":  "string",
+                                                                                                                           "$value":  "common_holograms"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                "name":  {
+                                                                                                             "$type":  "CName",
+                                                                                                             "$storage":  "string",
+                                                                                                             "$value":  "default"
+                                                                                                         },
+                                                                                                "tags":  [
+
+                                                                                                         ]
+                                                                                            }
+                                                                               },
+                                                                               {
+                                                                                   "HandleId":  "3",
+                                                                                   "Data":  {
+                                                                                                "$type":  "meshMeshAppearance",
+                                                                                                "chunkMaterials":  [
+                                                                                                                       {
+                                                                                                                           "$type":  "CName",
+                                                                                                                           "$storage":  "string",
+                                                                                                                           "$value":  "screen_UI"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                "name":  {
+                                                                                                             "$type":  "CName",
+                                                                                                             "$storage":  "string",
+                                                                                                             "$value":  "screen_ui"
+                                                                                                         },
+                                                                                                "tags":  [
+
+                                                                                                         ]
+                                                                                            }
+                                                                               },
+                                                                               {
+                                                                                   "HandleId":  "4",
+                                                                                   "Data":  {
+                                                                                                "$type":  "meshMeshAppearance",
+                                                                                                "chunkMaterials":  [
+                                                                                                                       {
+                                                                                                                           "$type":  "CName",
+                                                                                                                           "$storage":  "string",
+                                                                                                                           "$value":  "ue_metro_window_screen"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                "name":  {
+                                                                                                             "$type":  "CName",
+                                                                                                             "$storage":  "string",
+                                                                                                             "$value":  "ue_metro_window_screen"
+                                                                                                         },
+                                                                                                "tags":  [
+
+                                                                                                         ]
+                                                                                            }
+                                                                               }
+                                                                           ],
+                                                           "boneNames":  [
+
+                                                                         ],
+                                                           "boneRigMatrices":  [
+
+                                                                               ],
+                                                           "boneVertexEpsilons":  [
+
+                                                                                  ],
+                                                           "boundingBox":  {
+                                                                               "$type":  "Box",
+                                                                               "Max":  {
+                                                                                           "$type":  "Vector4",
+                                                                                           "W":  1,
+                                                                                           "X":  0,
+                                                                                           "Y":  2.46519033E-32,
+                                                                                           "Z":  1.5
+                                                                                       },
+                                                                               "Min":  {
+                                                                                           "$type":  "Vector4",
+                                                                                           "W":  1,
+                                                                                           "X":  -5,
+                                                                                           "Y":  -0.0641078949,
+                                                                                           "Z":  -1.25257115E-16
+                                                                                       }
+                                                                           },
+                                                           "castGlobalShadowsCachedInCook":  1,
+                                                           "castLocalShadowsCachedInCook":  1,
+                                                           "castsRayTracedShadowsFromOriginalGeometry":  1,
+                                                           "consoleBias":  0,
+                                                           "constrainAutoHideDistanceToTerrainHeightMap":  0,
+                                                           "cookingPlatform":  "PLATFORM_PC",
+                                                           "externalMaterials":  [
+
+                                                                                 ],
+                                                           "floatTrackNames":  [
+
+                                                                               ],
+                                                           "forceLoadAllAppearances":  0,
+                                                           "geometryHash":  "18330074651130620227",
+                                                           "inplaceResources":  [
+
+                                                                                ],
+                                                           "isPlayerShadowMesh":  0,
+                                                           "isShadowMesh":  1,
+                                                           "localMaterialBuffer":  {
+                                                                                       "$type":  "meshMeshMaterialBuffer",
+                                                                                       "materials":  [
+                                                                                                         {
+                                                                                                             "$type":  "CMaterialInstance",
+                                                                                                             "audioTag":  {
+                                                                                                                              "$type":  "CName",
+                                                                                                                              "$storage":  "string",
+                                                                                                                              "$value":  "None"
+                                                                                                                          },
+                                                                                                             "baseMaterial":  {
+                                                                                                                                  "DepotPath":  {
+                                                                                                                                                    "$type":  "ResourcePath",
+                                                                                                                                                    "$storage":  "string",
+                                                                                                                                                    "$value":  "engine\\materials\\metal_base.remt"
+                                                                                                                                                },
+                                                                                                                                  "Flags":  "Default"
+                                                                                                                              },
+                                                                                                             "cookingPlatform":  "PLATFORM_None",
+                                                                                                             "enableMask":  0,
+                                                                                                             "metadata":  null,
+                                                                                                             "resourceVersion":  4,
+                                                                                                             "values":  [
+
+                                                                                                                        ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "$type":  "CMaterialInstance",
+                                                                                                             "audioTag":  {
+                                                                                                                              "$type":  "CName",
+                                                                                                                              "$storage":  "string",
+                                                                                                                              "$value":  "None"
+                                                                                                                          },
+                                                                                                             "baseMaterial":  {
+                                                                                                                                  "DepotPath":  {
+                                                                                                                                                    "$type":  "ResourcePath",
+                                                                                                                                                    "$storage":  "string",
+                                                                                                                                                    "$value":  "base\\fx\\shaders\\parallaxscreen_transparent_ui.mt"
+                                                                                                                                                },
+                                                                                                                                  "Flags":  "Default"
+                                                                                                                              },
+                                                                                                             "cookingPlatform":  "PLATFORM_None",
+                                                                                                             "enableMask":  0,
+                                                                                                             "metadata":  null,
+                                                                                                             "resourceVersion":  4,
+                                                                                                             "values":  [
+
+                                                                                                                        ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "$type":  "CMaterialInstance",
+                                                                                                             "audioTag":  {
+                                                                                                                              "$type":  "CName",
+                                                                                                                              "$storage":  "string",
+                                                                                                                              "$value":  "None"
+                                                                                                                          },
+                                                                                                             "baseMaterial":  {
+                                                                                                                                  "DepotPath":  {
+                                                                                                                                                    "$type":  "ResourcePath",
+                                                                                                                                                    "$storage":  "string",
+                                                                                                                                                    "$value":  "base\\fx\\shaders\\parallaxscreen_transparent_ui.mt"
+                                                                                                                                                },
+                                                                                                                                  "Flags":  "Default"
+                                                                                                                              },
+                                                                                                             "cookingPlatform":  "PLATFORM_None",
+                                                                                                             "enableMask":  0,
+                                                                                                             "metadata":  null,
+                                                                                                             "resourceVersion":  4,
+                                                                                                             "values":  [
+                                                                                                                            {
+                                                                                                                                "$type":  "Vector4",
+                                                                                                                                "IntensityPerLayer":  {
+                                                                                                                                                          "$type":  "Vector4",
+                                                                                                                                                          "W":  0.00100000005,
+                                                                                                                                                          "X":  1,
+                                                                                                                                                          "Y":  0.0500000007,
+                                                                                                                                                          "Z":  0.00200000009
+                                                                                                                                                      }
+                                                                                                                            },
+                                                                                                                            {
+                                                                                                                                "$type":  "Float",
+                                                                                                                                "FixToPbr":  1
+                                                                                                                            },
+                                                                                                                            {
+                                                                                                                                "$type":  "Float",
+                                                                                                                                "EmissiveEV":  8
+                                                                                                                            }
+                                                                                                                        ]
+                                                                                                         }
+                                                                                                     ],
+                                                                                       "rawData":  {
+                                                                                                       "BufferId":  "1",
+                                                                                                       "Flags":  7471104,
+                                                                                                       "Type":  "WolvenKit.RED4.Archive.Buffer.CR2WList, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                                                                                       "Data":  {
+                                                                                                                    "Files":  [
+                                                                                                                                  {
+                                                                                                                                      "Version":  195,
+                                                                                                                                      "BuildVersion":  0,
+                                                                                                                                      "RootChunk":  {
+                                                                                                                                                        "$type":  "CMaterialInstance",
+                                                                                                                                                        "audioTag":  {
+                                                                                                                                                                         "$type":  "CName",
+                                                                                                                                                                         "$storage":  "string",
+                                                                                                                                                                         "$value":  "None"
+                                                                                                                                                                     },
+                                                                                                                                                        "baseMaterial":  {
+                                                                                                                                                                             "DepotPath":  {
+                                                                                                                                                                                               "$type":  "ResourcePath",
+                                                                                                                                                                                               "$storage":  "string",
+                                                                                                                                                                                               "$value":  "engine\\materials\\metal_base.remt"
+                                                                                                                                                                                           },
+                                                                                                                                                                             "Flags":  "Default"
+                                                                                                                                                                         },
+                                                                                                                                                        "cookingPlatform":  "PLATFORM_None",
+                                                                                                                                                        "enableMask":  0,
+                                                                                                                                                        "metadata":  null,
+                                                                                                                                                        "resourceVersion":  4,
+                                                                                                                                                        "values":  [
+
+                                                                                                                                                                   ]
+                                                                                                                                                    },
+                                                                                                                                      "EmbeddedFiles":  [
+
+                                                                                                                                                        ]
+                                                                                                                                  },
+                                                                                                                                  {
+                                                                                                                                      "Version":  195,
+                                                                                                                                      "BuildVersion":  0,
+                                                                                                                                      "RootChunk":  {
+                                                                                                                                                        "$type":  "CMaterialInstance",
+                                                                                                                                                        "audioTag":  {
+                                                                                                                                                                         "$type":  "CName",
+                                                                                                                                                                         "$storage":  "string",
+                                                                                                                                                                         "$value":  "None"
+                                                                                                                                                                     },
+                                                                                                                                                        "baseMaterial":  {
+                                                                                                                                                                             "DepotPath":  {
+                                                                                                                                                                                               "$type":  "ResourcePath",
+                                                                                                                                                                                               "$storage":  "string",
+                                                                                                                                                                                               "$value":  "base\\fx\\shaders\\parallaxscreen_transparent_ui.mt"
+                                                                                                                                                                                           },
+                                                                                                                                                                             "Flags":  "Default"
+                                                                                                                                                                         },
+                                                                                                                                                        "cookingPlatform":  "PLATFORM_None",
+                                                                                                                                                        "enableMask":  0,
+                                                                                                                                                        "metadata":  null,
+                                                                                                                                                        "resourceVersion":  4,
+                                                                                                                                                        "values":  [
+
+                                                                                                                                                                   ]
+                                                                                                                                                    },
+                                                                                                                                      "EmbeddedFiles":  [
+
+                                                                                                                                                        ]
+                                                                                                                                  },
+                                                                                                                                  {
+                                                                                                                                      "Version":  195,
+                                                                                                                                      "BuildVersion":  0,
+                                                                                                                                      "RootChunk":  {
+                                                                                                                                                        "$type":  "CMaterialInstance",
+                                                                                                                                                        "audioTag":  {
+                                                                                                                                                                         "$type":  "CName",
+                                                                                                                                                                         "$storage":  "string",
+                                                                                                                                                                         "$value":  "None"
+                                                                                                                                                                     },
+                                                                                                                                                        "baseMaterial":  {
+                                                                                                                                                                             "DepotPath":  {
+                                                                                                                                                                                               "$type":  "ResourcePath",
+                                                                                                                                                                                               "$storage":  "string",
+                                                                                                                                                                                               "$value":  "base\\fx\\shaders\\parallaxscreen_transparent_ui.mt"
+                                                                                                                                                                                           },
+                                                                                                                                                                             "Flags":  "Default"
+                                                                                                                                                                         },
+                                                                                                                                                        "cookingPlatform":  "PLATFORM_None",
+                                                                                                                                                        "enableMask":  0,
+                                                                                                                                                        "metadata":  null,
+                                                                                                                                                        "resourceVersion":  4,
+                                                                                                                                                        "values":  [
+                                                                                                                                                                       {
+                                                                                                                                                                           "$type":  "Vector4",
+                                                                                                                                                                           "IntensityPerLayer":  {
+                                                                                                                                                                                                     "$type":  "Vector4",
+                                                                                                                                                                                                     "W":  0.00100000005,
+                                                                                                                                                                                                     "X":  1,
+                                                                                                                                                                                                     "Y":  0.0500000007,
+                                                                                                                                                                                                     "Z":  0.00200000009
+                                                                                                                                                                                                 }
+                                                                                                                                                                       },
+                                                                                                                                                                       {
+                                                                                                                                                                           "$type":  "Float",
+                                                                                                                                                                           "FixToPbr":  1
+                                                                                                                                                                       },
+                                                                                                                                                                       {
+                                                                                                                                                                           "$type":  "Float",
+                                                                                                                                                                           "EmissiveEV":  8
+                                                                                                                                                                       }
+                                                                                                                                                                   ]
+                                                                                                                                                    },
+                                                                                                                                      "EmbeddedFiles":  [
+
+                                                                                                                                                        ]
+                                                                                                                                  }
+                                                                                                                              ]
+                                                                                                                }
+                                                                                                   },
+                                                                                       "rawDataHeaders":  [
+                                                                                                              {
+                                                                                                                  "$type":  "meshLocalMaterialHeader",
+                                                                                                                  "offset":  0,
+                                                                                                                  "size":  384
+                                                                                                              },
+                                                                                                              {
+                                                                                                                  "$type":  "meshLocalMaterialHeader",
+                                                                                                                  "offset":  384,
+                                                                                                                  "size":  400
+                                                                                                              },
+                                                                                                              {
+                                                                                                                  "$type":  "meshLocalMaterialHeader",
+                                                                                                                  "offset":  784,
+                                                                                                                  "size":  615
+                                                                                                              }
+                                                                                                          ]
+                                                                                   },
+                                                           "localMaterialInstances":  [
+
+                                                                                      ],
+                                                           "lodBoneMask":  [
+
+                                                                           ],
+                                                           "lodLevelInfo":  [
+                                                                                0
+                                                                            ],
+                                                           "materialEntries":  [
+                                                                                   {
+                                                                                       "$type":  "CMeshMaterialEntry",
+                                                                                       "index":  0,
+                                                                                       "isLocalInstance":  1,
+                                                                                       "name":  {
+                                                                                                    "$type":  "CName",
+                                                                                                    "$storage":  "string",
+                                                                                                    "$value":  "common_holograms"
+                                                                                                }
+                                                                                   },
+                                                                                   {
+                                                                                       "$type":  "CMeshMaterialEntry",
+                                                                                       "index":  1,
+                                                                                       "isLocalInstance":  1,
+                                                                                       "name":  {
+                                                                                                    "$type":  "CName",
+                                                                                                    "$storage":  "string",
+                                                                                                    "$value":  "screen_UI"
+                                                                                                }
+                                                                                   },
+                                                                                   {
+                                                                                       "$type":  "CMeshMaterialEntry",
+                                                                                       "index":  2,
+                                                                                       "isLocalInstance":  1,
+                                                                                       "name":  {
+                                                                                                    "$type":  "CName",
+                                                                                                    "$storage":  "string",
+                                                                                                    "$value":  "ue_metro_window_screen"
+                                                                                                }
+                                                                                   }
+                                                                               ],
+                                                           "objectType":  "ROT_Static",
+                                                           "parameters":  [
+
+                                                                          ],
+                                                           "preloadExternalMaterials":  [
+
+                                                                                        ],
+                                                           "preloadLocalMaterialInstances":  [
+
+                                                                                             ],
+                                                           "renderResourceBlob":  {
+                                                                                      "HandleId":  "5",
+                                                                                      "Data":  {
+                                                                                                   "$type":  "rendRenderMeshBlob",
+                                                                                                   "header":  {
+                                                                                                                  "$type":  "rendRenderMeshBlobHeader",
+                                                                                                                  "bonePositions":  [
+
+                                                                                                                                    ],
+                                                                                                                  "customData":  [
+
+                                                                                                                                 ],
+                                                                                                                  "customDataElemStride":  0,
+                                                                                                                  "dataProcessing":  1,
+                                                                                                                  "indexBufferOffset":  1024,
+                                                                                                                  "indexBufferSize":  12,
+                                                                                                                  "opacityMicromaps":  [
+
+                                                                                                                                       ],
+                                                                                                                  "quantizationOffset":  {
+                                                                                                                                             "$type":  "Vector4",
+                                                                                                                                             "W":  1,
+                                                                                                                                             "X":  -2.5,
+                                                                                                                                             "Y":  -0.0320539474,
+                                                                                                                                             "Z":  0.75
+                                                                                                                                         },
+                                                                                                                  "quantizationScale":  {
+                                                                                                                                            "$type":  "Vector4",
+                                                                                                                                            "W":  0,
+                                                                                                                                            "X":  2.5,
+                                                                                                                                            "Y":  0.0320539474,
+                                                                                                                                            "Z":  0.75
+                                                                                                                                        },
+                                                                                                                  "renderChunkInfos":  [
+                                                                                                                                           {
+                                                                                                                                               "$type":  "rendChunk",
+                                                                                                                                               "baseRenderMask":  0,
+                                                                                                                                               "chunkIndices":  {
+                                                                                                                                                                    "$type":  "rendIndexBufferChunk",
+                                                                                                                                                                    "pe":  "IBCT_IndexUShort",
+                                                                                                                                                                    "teOffset":  0
+                                                                                                                                                                },
+                                                                                                                                               "chunkVertices":  {
+                                                                                                                                                                     "$type":  "rendVertexBufferChunk",
+                                                                                                                                                                     "byteOffsets":  {
+                                                                                                                                                                                         "Elements":  [
+                                                                                                                                                                                                          0,
+                                                                                                                                                                                                          32,
+                                                                                                                                                                                                          48,
+                                                                                                                                                                                                          80,
+                                                                                                                                                                                                          0
+                                                                                                                                                                                                      ]
+                                                                                                                                                                                     },
+                                                                                                                                                                     "vertexLayout":  {
+                                                                                                                                                                                          "$type":  "GpuWrapApiVertexLayoutDesc",
+                                                                                                                                                                                          "elements":  {
+                                                                                                                                                                                                           "Elements":  [
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  0,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Short4N",
+                                                                                                                                                                                                                                "usage":  "PS_Position",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  1,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Float16_2",
+                                                                                                                                                                                                                                "usage":  "PS_TexCoord",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  2,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Dec4",
+                                                                                                                                                                                                                                "usage":  "PS_Normal",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  2,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Dec4",
+                                                                                                                                                                                                                                "usage":  "PS_Tangent",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  3,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Color",
+                                                                                                                                                                                                                                "usage":  "PS_Color",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  3,
+                                                                                                                                                                                                                                "streamType":  "ST_PerVertex",
+                                                                                                                                                                                                                                "type":  "PT_Float16_2",
+                                                                                                                                                                                                                                "usage":  "PS_TexCoord",
+                                                                                                                                                                                                                                "usageIndex":  1
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  7,
+                                                                                                                                                                                                                                "streamType":  "ST_PerInstance",
+                                                                                                                                                                                                                                "type":  "PT_Float4",
+                                                                                                                                                                                                                                "usage":  "PS_InstanceTransform",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  7,
+                                                                                                                                                                                                                                "streamType":  "ST_PerInstance",
+                                                                                                                                                                                                                                "type":  "PT_Float4",
+                                                                                                                                                                                                                                "usage":  "PS_InstanceTransform",
+                                                                                                                                                                                                                                "usageIndex":  1
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  7,
+                                                                                                                                                                                                                                "streamType":  "ST_PerInstance",
+                                                                                                                                                                                                                                "type":  "PT_Float4",
+                                                                                                                                                                                                                                "usage":  "PS_InstanceTransform",
+                                                                                                                                                                                                                                "usageIndex":  2
+                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                "$type":  "GpuWrapApiVertexPackingPackingElement",
+                                                                                                                                                                                                                                "streamIndex":  0,
+                                                                                                                                                                                                                                "streamType":  "ST_Invalid",
+                                                                                                                                                                                                                                "type":  "PT_Invalid",
+                                                                                                                                                                                                                                "usage":  "PS_Invalid",
+                                                                                                                                                                                                                                "usageIndex":  0
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                        ]
+                                                                                                                                                                                                       },
+                                                                                                                                                                                          "hash":  223007318,
+                                                                                                                                                                                          "slotMask":  143,
+                                                                                                                                                                                          "slotStrides":  {
+                                                                                                                                                                                                              "Elements":  [
+                                                                                                                                                                                                                               8,
+                                                                                                                                                                                                                               4,
+                                                                                                                                                                                                                               8,
+                                                                                                                                                                                                                               8,
+                                                                                                                                                                                                                               0,
+                                                                                                                                                                                                                               0,
+                                                                                                                                                                                                                               0,
+                                                                                                                                                                                                                               48
+                                                                                                                                                                                                                           ]
+                                                                                                                                                                                                          }
+                                                                                                                                                                                      }
+                                                                                                                                                                 },
+                                                                                                                                               "lodMask":  1,
+                                                                                                                                               "materialId":  [
+
+                                                                                                                                                              ],
+                                                                                                                                               "mergedRenderMask":  0,
+                                                                                                                                               "numIndices":  6,
+                                                                                                                                               "numVertices":  4,
+                                                                                                                                               "renderMask":  "MCF_RenderInScene",
+                                                                                                                                               "vertexFactory":  2
+                                                                                                                                           }
+                                                                                                                                       ],
+                                                                                                                  "renderChunks":  [
+
+                                                                                                                                   ],
+                                                                                                                  "renderLODs":  [
+                                                                                                                                     0
+                                                                                                                                 ],
+                                                                                                                  "speedTreeWind":  [
+
+                                                                                                                                    ],
+                                                                                                                  "topology":  [
+                                                                                                                                   {
+                                                                                                                                       "$type":  "rendTopologyData",
+                                                                                                                                       "data":  [
+
+                                                                                                                                                ],
+                                                                                                                                       "dataStride":  0,
+                                                                                                                                       "metadata":  [
+
+                                                                                                                                                    ],
+                                                                                                                                       "metadataStride":  0
+                                                                                                                                   }
+                                                                                                                               ],
+                                                                                                                  "topologyData":  [
+
+                                                                                                                                   ],
+                                                                                                                  "topologyDataStride":  0,
+                                                                                                                  "topologyMetadata":  [
+
+                                                                                                                                       ],
+                                                                                                                  "topologyMetadataStride":  0,
+                                                                                                                  "version":  20,
+                                                                                                                  "vertexBufferSize":  112
+                                                                                                              },
+                                                                                                   "renderBuffer":  {
+                                                                                                                        "BufferId":  "2",
+                                                                                                                        "Flags":  7471104,
+                                                                                                                        "Bytes":  "/3//f/9//38BgAGAAYD/fwGAAYD/f/9//3//fwGA/38AAAA8ADwAAAA8ADwAAAAA+Pn/XwDg9x/4+f9fAOD3H/j5/18A4Pcf+Pn/XwDg9x9/f3//AAAAAH9/f/8AAAAAf39//wAAAAB/f3//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAQAAAAAAAQADAA=="
+                                                                                                                    }
+                                                                                               }
+                                                                                  },
+                                                           "resourceVersion":  3,
+                                                           "saveDateTime":  "1048576",
+                                                           "surfaceAreaPerAxis":  {
+                                                                                      "$type":  "Vector3",
+                                                                                      "X":  0.0961618423,
+                                                                                      "Y":  7.5,
+                                                                                      "Z":  8.32667268E-16
+                                                                                  },
+                                                           "useRayTracingShadowLODBias":  0
+                                                       }
+                                       }
+                                   ]
+             }
+}

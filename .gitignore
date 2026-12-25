@@ -1,0 +1,36 @@
+# Runtime output written by the VR port / addons while the game runs (not shipped files)
+*.log
+red4ext/plugins/cyberpunkvrport/lua/CyberpunkVRPort_Stereo/bridge/vrcam_active.txt
+red4ext/plugins/cyberpunkvrport/lua/CyberpunkVRPort_VRIK/vrik_recenter.ini
+red4ext/plugins/cyberpunkvrport/lua/CyberpunkVRPort_VRIK/vrik_settings.ini
+red4ext/plugins/cyberpunkvrport/lua/CyberpunkVRPort_TacticalBelt/belt.cfg
+tablet_alignment.json
+# Status file the tablet's Lua writes while the game runs
+browser-fit-status.json
+# CET's per-mod database, written into the (linked) CET mod folder while the game runs
+db.sqlite3
+
+# Built by tools/build-archive.ps1 from source/archive (deploy.ps1 runs it)
+archive/pc/mod/SamuraiTablet.archive
+# Live panel tuning file (read by the Lua companion while testing)
+panel_tune.txt
+
+# The player's SamuraiOS settings (written by the CET companion, modules/settings.lua)
+settings.json
+
+# Where the tablet waits in each vehicle (written by the CET side, modules/tablet/cars.lua)
+car_spots.json
+
+# Release zips (tools/release.ps1)
+dist/
+
+# Audio plugin: the RED4ext SDK (fetched, see source/audio-plugin/README.md) and build output
+source/audio-plugin/third_party/RED4ext.SDK/
+source/audio-plugin/third_party/RED4ext.SDK-2.51/
+source/audio-plugin/build/
+source/audio-plugin/build-2.51/
+
+# The web on the tablet: build output (source/web-plugin/README.md)
+source/gps-plugin/build/
+source/web-plugin/build/
+source/web-plugin/browser/build/
