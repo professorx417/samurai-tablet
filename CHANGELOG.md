@@ -35,6 +35,7 @@ The first public release.
 - A tap on a reply or a notification can't pick the wrong one when the list changes at that moment.
 - The first mail into an empty inbox gives a notification.
 - ON ITS WAY no longer sticks in VEHICLES.
+- TV: FULL SCREEN no longer covers the volume buttons at the LARGE and X-LARGE text sizes.
 
 ## 1.1.0 (2026-12-20, playtest)
 
